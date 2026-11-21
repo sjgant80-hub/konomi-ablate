@@ -6,7 +6,7 @@
   "main": "ablate.mjs",
   "exports": { ".": "./ablate.mjs", "./segment": "./segment.mjs", "./cost": "./cost.mjs" },
   "files": ["segment.mjs", "ablate.mjs", "cost.mjs", "README.md", "LICENSE"],
-  "scripts": { "test": "node test.mjs" },
+  "scripts": { "test": "node test.mjs && node genome.test.mjs" },
   "keywords": ["prompt-engineering", "ablation", "system-prompt", "token-cost", "llm-evaluation", "finops"],
   "license": "MIT",
   "repository": { "type": "git", "url": "git+https://github.com/sjgant80-hub/konomi-ablate.git" },

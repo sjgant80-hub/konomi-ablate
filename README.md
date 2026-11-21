@@ -2,6 +2,8 @@
 
 ### ▶ **Live: https://sjgant80-hub.github.io/konomi-ablate/**
 
+This repository is a cell of the [estate genome](https://sjgant80-hub.github.io/estate-genome/): its `seed.json` and `genome/` hooks pass the four-trait birth check on every push.
+
 How much of your system prompt is doing nothing — and what is that costing you every month?
 
 [![witness](https://github.com/sjgant80-hub/konomi-ablate/actions/workflows/witness.yml/badge.svg)](https://github.com/sjgant80-hub/konomi-ablate/actions/workflows/witness.yml)
